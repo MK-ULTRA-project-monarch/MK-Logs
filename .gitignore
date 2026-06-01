@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# MK-logs generated reports
+mk-logs-*.txt
+
+# Logs / test data you don't want published
+*.log
+*.evtx
+
+# OS cruft
+.DS_Store
+Thumbs.db
